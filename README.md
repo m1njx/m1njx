@@ -63,6 +63,10 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 [![m1njx/ai_chat_bot](assets/repo-ai_chat_bot.svg)](https://github.com/m1njx/ai_chat_bot)
 
+---
+
+## Data & ML
+
 ### 🌱 EcoJeju-Agent
 
 **제주 생활폐기물 공공데이터 분석 AI Agent**
@@ -83,10 +87,6 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 `Python` `Pandas` `Streamlit` `OpenAI Responses API`
 
 [m1njx/EcoJeju-Agent-2026](https://github.com/m1njx/EcoJeju-Agent-2026) · 비공개
-
----
-
-## Data & ML
 
 ### ⚾ 투구 제구 성공 확률 예측
 
