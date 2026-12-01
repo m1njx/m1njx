@@ -63,9 +63,41 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 [![m1njx/ai_chat_bot](assets/repo-ai_chat_bot.svg)](https://github.com/m1njx/ai_chat_bot)
 
+### 📷 AI Camera
+
+**아이폰 온디바이스 장면 분석과 프리뷰 노출 보정 프로토타입**
+
+카메라 프레임을 기기에서 분석하고 선택한 촬영 모드에 맞춰 프리뷰 노출을 조정합니다. AI 보정은 기본적으로 꺼져 있으며 녹화 중에는 장면 분석만 수행합니다.
+
+- **검증 범위**: iPhone 17 Pro의 세 렌즈에서 AI 전환을 확인했습니다. 실제 명암 변화에 따른 노출 조정과 장시간 비교는 추가 검증이 필요합니다.
+
+`Swift` `SwiftUI` `AVFoundation`
+
+[m1njx/AI_Camera](https://github.com/m1njx/AI_Camera) · 비공개
+
 ---
 
 ## Data & ML
+
+### 🚧 CityFlow AI
+
+**도로 파손 민원 위험 평가와 보수 우선순위 분석**
+
+2026 연암 AI 해커톤에서 팀 트러블메이커가 개발한 행정 지원 도구입니다. 도로 파손 민원 **7,594건**을 바탕으로 미처리 민원의 위험을 평가하고 잔여 예산 안에서 보수 전략을 비교합니다.
+
+**구름 AI 해커톤 대상** · 위험 분석 · 예산 비교 · 보고서
+
+<details>
+<summary>구현과 검증 살펴보기</summary>
+
+- **분석과 탐색**: 민원 위치와 위험 등급을 지도에서 확인하고, 개별 위험 평가와 예산별 보수 우선순위를 살펴볼 수 있습니다.
+- **보고서와 검증**: 계산 근거와 가정, 한계를 포함한 평가서와 종합 보고서를 생성합니다. 제출본에는 API·위험 분석·예산 계획·보고서 스모크 테스트가 포함됩니다.
+
+</details>
+
+`Python` `scikit-learn` `OpenAI API`
+
+[hackathon-202611-ai-troublemaker/troublemaker](https://github.com/hackathon-202611-ai-troublemaker/troublemaker) · 비공개
 
 ### 🌱 EcoJeju-Agent
 
@@ -80,13 +112,13 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 - **분석과 설명**: 크린하우스와 재활용 수거함 등 등록 자료를 조회·집계하고, 근거가 부족한 경우 추정 대신 답변을 제한합니다.
 - **실행과 검증**: 오프라인 규칙 기반, 모의 모델, 승인된 GPT 연동 모드를 분리하고 분석 결과·계획·실행 기록을 내려받을 수 있도록 구성했습니다.
-- **보관 범위**: 데이터와 일부 배포 구성요소가 제외된 비공개 코드 사본으로, 저장소만으로 실행 재현을 보장하지 않습니다.
+- **보관 범위**: 데이터와 일부 배포 구성요소가 제외된 코드 사본으로, 저장소만으로 실행 재현을 보장하지 않습니다.
 
 </details>
 
 `Python` `Pandas` `Streamlit` `OpenAI Responses API`
 
-[m1njx/EcoJeju-Agent-2026](https://github.com/m1njx/EcoJeju-Agent-2026) · 비공개
+[m1njx/EcoJeju-Agent-2026](https://github.com/m1njx/EcoJeju-Agent-2026)
 
 ### ⚾ 투구 제구 성공 확률 예측
 
@@ -157,6 +189,7 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 | 분야 | 주요 기술 |
 |---|---|
+| iOS | Swift, SwiftUI, AVFoundation |
 | 데이터 분석 · ML | Python, Pandas, NumPy, SciPy, scikit-learn, PyTorch, LightGBM, XGBoost, CatBoost |
 | 공간 데이터 | GeoPandas, Shapely, PyProj, PyArrow, Folium |
 | AI · 검색 | Gemini API, OpenAI API, LM Studio, FAISS, Sentence-Transformers, RAG |
@@ -169,6 +202,7 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 | 기간 | 활동 | 내용 |
 |---|---|---|
+| 2026.11.28 – 11.29 | 구름 AI 해커톤 | **CityFlow AI · 대상** |
 | 2026.06 – 09 | LG Aimers 9기 | DACON 온라인 해커톤 · 투구 제구 성공 확률 예측 |
 | 2026.04 – 07 | 국가데이터 활용대회 | 코로나19 초과사망 다차원 분석 및 고령층 보호 정책 제안 |
 | 2026.05.09 – 05.10 | 구름 AI 해커톤 | **UniBoard · 대상** |
