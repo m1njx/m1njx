@@ -69,15 +69,44 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 카메라 프레임을 기기에서 분석하고 선택한 촬영 모드에 맞춰 프리뷰 노출을 조정합니다. AI 보정은 기본적으로 꺼져 있으며 녹화 중에는 장면 분석만 수행합니다.
 
+**온디바이스 분석** · 촬영 모드별 노출 보정 · 녹화 중 분석 전용
+
+<details>
+<summary>구현과 검증 살펴보기</summary>
+
+- **분석과 보정**: 기기에서 카메라 프레임을 분석하고, 선택한 촬영 모드에 맞춰 프리뷰 노출을 조정합니다. 녹화 중에는 장면 분석만 수행합니다.
 - **검증 범위**: iPhone 17 Pro의 세 렌즈에서 AI 전환을 확인했습니다. 실제 명암 변화에 따른 노출 조정과 장시간 비교는 추가 검증이 필요합니다.
+
+</details>
 
 `Swift` `SwiftUI` `AVFoundation`
 
-[m1njx/AI_Camera](https://github.com/m1njx/AI_Camera) · 비공개
+[![m1njx/AI_Camera](assets/repo-AI_Camera.svg)](https://github.com/m1njx/AI_Camera) · 비공개
 
 ---
 
 ## Data & ML
+
+### 🛡️ SafeVision AI 2026
+
+**현장 사진에서 위험 유형·근거·예방수칙을 생성하는 오프라인 AI 에이전트**
+
+K-water AI 챌린지에서 산업 현장 사진 한 장으로 위험 코드(11종), 관측 근거, 예방수칙, 법령 출처, 위험성 수준을 JSON으로 생성하는 에이전트를 개발했습니다. 인터넷이 차단된 L4 GPU 1장 환경에서 Public 1,800초 안에 실행되어야 합니다.
+
+**K-water AI 챌린지** · Public 최고 **56.39** · 베이스라인 42.04 대비 +14.35
+
+<details>
+<summary>구현과 검증 살펴보기</summary>
+
+- **모델과 성능**: 공식 베이스라인(Qwen3-VL-4B) 위에 11코드 판정 LoRA, DINOv2·SigLIP2 특징 기반 ASL 헤드, 법령 조문 RAG, 규칙 기반 안전 문장 후처리를 결합했습니다. 공식 Public 점수를 42.04에서 최고 **56.39**(G1 v7.5X)까지 올렸고, 목표였던 80점에는 도달하지 못했습니다.
+- **실험과 실패 기록**: 사전등록 후 제출하고, 로컬 사전 예측이 공식 점수와 크게 어긋난 사례(SUB020 −10.06점)와 시간 제한 초과로 채점에 실패한 사례(E04)를 원인과 함께 남겼습니다.
+- **보관 범위**: 코드·보고서·검증 기록만 담은 비공개 아카이브입니다. 제출 ZIP, 모델 가중치, 대회 제공 데이터와 외부 데이터 원본은 포함하지 않습니다.
+
+</details>
+
+`Python` `PyTorch` `Transformers` `PEFT (LoRA)` `Qwen3-VL` `DINOv2` `SigLIP2` `scikit-learn` `CatBoost`
+
+[![m1njx/kwater-challenge-2026](assets/repo-kwater-challenge-2026.svg)](https://github.com/m1njx/kwater-challenge-2026) · 비공개
 
 ### 🚧 CityFlow AI
 
@@ -97,7 +126,7 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 `Python` `scikit-learn` `OpenAI API`
 
-[hackathon-202611-ai-troublemaker/troublemaker](https://github.com/hackathon-202611-ai-troublemaker/troublemaker) · 비공개
+[![hackathon-202611-ai-troublemaker/troublemaker](assets/repo-troublemaker.svg)](https://github.com/hackathon-202611-ai-troublemaker/troublemaker) · 비공개
 
 ### 🌱 EcoJeju-Agent
 
@@ -118,7 +147,7 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 `Python` `Pandas` `Streamlit` `OpenAI Responses API`
 
-[m1njx/EcoJeju-Agent-2026](https://github.com/m1njx/EcoJeju-Agent-2026)
+[![m1njx/EcoJeju-Agent-2026](assets/repo-EcoJeju-Agent-2026.svg)](https://github.com/m1njx/EcoJeju-Agent-2026)
 
 ### ⚾ 투구 제구 성공 확률 예측
 
@@ -192,7 +221,7 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 | iOS | Swift, SwiftUI, AVFoundation |
 | 데이터 분석 · ML | Python, Pandas, NumPy, SciPy, scikit-learn, PyTorch, LightGBM, XGBoost, CatBoost |
 | 공간 데이터 | GeoPandas, Shapely, PyProj, PyArrow, Folium |
-| AI · 검색 | Gemini API, OpenAI API, LM Studio, FAISS, Sentence-Transformers, RAG |
+| AI · 검색 | Qwen3-VL, PEFT(LoRA), DINOv2, SigLIP2, Gemini API, OpenAI API, LM Studio, FAISS, Sentence-Transformers, RAG |
 | 웹 | React, Next.js, TypeScript, Vite, Tailwind CSS, FastAPI, Streamlit |
 | 데이터 · 인프라 · 검증 | PostgreSQL, Supabase, Redis, NAVER Cloud Object Storage, Docker, GCP, Vercel, Playwright |
 
@@ -202,6 +231,7 @@ KBO 10개 구단 팬을 위한 직관 일정·참석 응답·기록·디지털 �
 
 | 기간 | 활동 | 내용 |
 |---|---|---|
+| 2026.11 – 12 | K-water AI 챌린지 | SafeVision AI · Public 최고 56.39 |
 | 2026.11.28 – 11.29 | 구름 AI 해커톤 | **CityFlow AI · 대상** |
 | 2026.06 – 09 | LG Aimers 9기 | DACON 온라인 해커톤 · 투구 제구 성공 확률 예측 |
 | 2026.04 – 07 | 국가데이터 활용대회 | 코로나19 초과사망 다차원 분석 및 고령층 보호 정책 제안 |
