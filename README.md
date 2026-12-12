@@ -10,7 +10,7 @@
 
 연암공과대학교 스마트소프트웨어과 재학
 
-[![Email](https://img.shields.io/badge/minje7240@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:minje7240@naver.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/민제-강-88566b3bb/)
+[![Email](https://img.shields.io/badge/minje7240@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:minje7240@naver.com) [![Gmail](https://img.shields.io/badge/kange724086@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kange724086@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/민제-강-88566b3bb/)
 
 </div>
 
